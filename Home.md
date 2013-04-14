@@ -3,5 +3,5 @@
 
 **Tools**
 
-[Package Creator](https://github.com/hetelek/Velocity/wiki/_preview)
+[Package Creator](https://github.com/hetelek/Velocity/wiki/Package-Creator)
 </center>
