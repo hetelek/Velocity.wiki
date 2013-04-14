@@ -19,8 +19,14 @@ About : The Package Creator is used to generate STFS packages that are used by X
 
 5. Click next.  Edit the data as needed on the next page.
 
+![Image 4](http://gyazo.com/239dc920c9d2fad2c3584c3831253792.png?1365916970)
+
 6. Click next.  Select images to use for your package, or leave them as default.  Please keep in mind the images must be 64x64 pixels.
 
-7. Click next, and select a save location.  Click Ok and the package will load into the STFS Package manager for editing.
+![Image 5](http://gyazo.com/908f7289fb1e3073e08f42c3ed3e3456.png?1365917048)
+
+7. Click next, and select a save location.  Click Finish and the package will load into the STFS Package manager for editing.
+
+![Image 6](http://gyazo.com/e136b506eb2f664cfde8c7ae68d0c6f9.png?1365917136)
 
 </center>
