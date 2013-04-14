@@ -1,5 +1,7 @@
-<center>**Welcome to the Velocity wiki!**</center>
+<center>**Welcome to the Velocity wiki!**
 
 
-<center>**Tools**
-* [Package Creator](https://github.com/hetelek/Velocity/wiki/_preview)
+**Tools**
+
+[Package Creator](https://github.com/hetelek/Velocity/wiki/_preview)
+</center>
