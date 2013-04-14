@@ -1,6 +1,6 @@
 <center>**Package Creator**</center>
 
-About : The Package Creator is used to generate STFS packages that are used by Xbox 360 to package files and act as a container to other files.  The package creator is unique to Velocity, due to the fact that most programs don't generate packages the correct way.  The only other way to generate LIVE/PIRS packages is by using XLAST in the Xbox 360 SDK, although it is ilegal to redistribute.
+About : The Package Creator is used to generate STFS packages that are used by Xbox 360 to package files and act as a container to other files.  The package creator is unique to Velocity, due to the fact that most programs don't generate packages the correct way.
 
 <center>**How to use the Package Creator**</center>
 <center>
