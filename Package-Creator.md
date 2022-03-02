@@ -1,9 +1,9 @@
-<center>**Package Creator**</center>
+**Package Creator**
 
 About : The Package Creator is used to generate STFS packages that are used by Xbox 360 to package files and act as a container to other files.  The package creator is unique to Velocity, due to the fact that most programs don't generate packages the correct way.
 
-<center>**How to use the Package Creator**</center>
-<center>
+**How to use the Package Creator**
+
 1. Open Velocity and click file -> Create Package.
 2. Click next.  Select the type of console that you will use the package on.  If you are unsure, select Retail.
 
@@ -28,5 +28,3 @@ About : The Package Creator is used to generate STFS packages that are used by X
 7. Click next, and select a save location.  Click Finish and the package will load into the STFS Package manager for editing.
 
 ![Image 6](http://gyazo.com/e136b506eb2f664cfde8c7ae68d0c6f9.png?1365917136)
-
-</center>
